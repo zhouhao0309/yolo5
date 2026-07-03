@@ -1,0 +1,8 @@
+## 项目说明
+
+本项目基于 [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5) 进行二次开发，主要用于个人学习、实验复现与自定义目标检测任务研究。
+
+本仓库包含本人在原始开源项目基础上的部分修改与扩展，原项目版权及许可证归原作者所有。本仓库继续遵循原项目 `AGPL-3.0` 开源许可证要求。
+
+Original project:
+- https://github.com/ultralytics/yolov5
